@@ -7,13 +7,13 @@
 ## 📸 Screenshots
 
 ### 🏠 Home Screen
-![Home Screen](Images\home.png)
+![Home Screen](Images/home.png)
 
 ### ✍️ Test in Progress
-![Test in Progress](Images\typing.png)
+![Test in Progress](Images/typing.png)
 
 ### 📊 Results Screen
-![Results Screen](Images\Results.png)
+![Results Screen](Images/Results.png)
 
 ---
 
